@@ -1,0 +1,218 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.menu {
+  background-color: mediumslateblue; 
+   width: 100%;                      
+  padding: 12px 0;                   
+  margin: 0;                         
+  text-align: center;               
+  position: relative;                
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 12px;
+  transition: 0.3s;
+}
+
+h1 {
+font-family: "Lucida Handwriting", cursive;
+color: indianred;
+text-align: center;
+}
+
+#p1 {
+text-align: center;
+}
+
+
+.pagina {
+    display: flex;              
+    flex-direction: column;      
+    gap: 1.5rem;                 
+    padding: 2rem;               
+       }
+
+.titulo {
+    color: #6323ed;
+    font-family: "Lucida Handwriting", cursive;
+    font-size: 2.5rem;
+    margin-left: 20px;
+    padding-bottom: 5px;
+
+    border-bottom: 3px solid mediumslateblue;
+    width: fit-content;
+    font-style: italic;
+        }
+
+
+
+#t0 {
+    text-align: left;
+    margin-left: 20px;
+    margin-right: 20px;
+    font-family: sans-serif;
+    font-size: 1.2rem;
+    color: mediumslateblue;
+    max-width: 800px;
+    font-weight: bold;
+    }
+
+#t1 {
+    font-family: sans-serif;
+    font-weight: bolder;
+    text-align: left;
+    padding-left: 30px;
+    font-size: 1.6rem;
+    color: rebeccapurple;
+    font-style: italic;
+    }
+
+#t2 {
+    font-size: 1.6rem;
+    padding-left: 30px;
+    font-family: serif;
+    color: indianred;
+    font-weight: bold;
+    }
+
+.img-responsiva {
+    width: 95vw;          
+    max-width: 95vw;      
+    height: auto;         
+    margin: 0 auto;     
+    padding: 8px;        
+    display: block;       
+    border-radius: 15px; 
+                 }
+
+@media (max-width: 600px) {
+    .titulo {
+        font-size: 2rem;
+        margin-left: 10px;
+                           }
+
+    #t0 {
+        font-size: 1rem;
+        margin-left: 10px;
+        margin-right: 10px;
+         }
+
+    #t1, #t2 {
+        font-size: 1.2rem;
+        padding-left: 10px;
+    }
+              } 
+
+
+@media print {
+    .pagina {
+        padding: 0;
+    }
+
+    .titulo, #t0, #t1, #t2 {
+        color: black !important;  
+    }
+
+    .img-responsiva {
+        display: none;           
+    }
+                }
+
+
+.form-cadastro {
+    width: 95%;
+    max-width: 900px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 12px rgba(150, 94, 255, 0.25);
+    font-family: Arial, sans-serif;
+               }
+
+
+.form-cadastro h2 {
+    color: indianred;
+    margin-bottom: 15px;
+                    }
+
+.confirmacao-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    background-color: whitesmoke;
+    border: 2px solid indianred;
+    border-radius: 10px;
+
+    padding: 15px;
+    margin-bottom: 30px;
+                       }
+
+.confirmacao-container label {
+    color: black;
+    font-family: monospace;
+    font-size: 18px;
+                              }
+
+.confirmacao-container input {
+    padding: 10px;
+    font-size: 16px;
+    width: 200px;
+    background-color: white;
+    border: 2px solid palevioletred;
+    border-radius: 6px;
+    color: white;
+                            }
+
+.confirmacao-container input:focus {
+    border-color: #b388ff;
+                                  }
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+      }
+
+.campo label {
+    font-size: 16px;
+    margin-bottom: 5px;
+    color: indianred;
+            }
+
+.campo input,
+.campo select {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 2px solid #c8a9ff;
+    background: #ffffff;
+    outline: none;
+              }
+.campo input:focus,
+.campo select:focus {
+    border-color: #9d6bff;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: darkred;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    margin-top: 10px;
+        }
+button:hover {
+    background: indianred;
+              }
